@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Natural Language to SQL Analyzer</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Natural Language to SQL Analyzer</h1>
+
+<form method="POST">
+
+<input
+type="text"
+name="question"
+placeholder="Ask Question..."
+required>
+
+<button type="submit">
+Generate SQL
+</button>
+
+</form>
+
+<h3>Generated SQL</h3>
+
+<textarea rows="8">
+{{ sql_query }}
+</textarea>
+
+</div>
+
+</body>
+</html>
